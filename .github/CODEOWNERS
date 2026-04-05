@@ -1,0 +1,16 @@
+# CODEOWNERS
+# Each line is a file pattern followed by one or more owners.
+# Order matters — last matching pattern takes precedence.
+
+# Default: CTO owns everything until the team grows
+* @cto
+
+# Infrastructure and CI — CTO required
+.github/ @cto
+prisma/ @cto
+*.config.* @cto
+Dockerfile @cto
+docker-compose*.yml @cto
+
+# Docs — anyone can update, no required review
+docs/ @cto
